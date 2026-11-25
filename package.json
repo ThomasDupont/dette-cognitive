@@ -1,0 +1,20 @@
+{
+  "name": "dette-cognitive",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "slidev build",
+    "dev": "slidev --open",
+    "dev:refresh": "slidev --open --force",
+    "export": "slidev export",
+    "test": "node --test tests/**/*.test.mjs"
+  },
+  "dependencies": {
+    "@shikijs/magic-move": "4.4.3",
+    "@slidev/cli": "53.0.0",
+    "@slidev/theme-default": "0.25.0",
+    "shiki": "4.4.3",
+    "slidev-theme-pixel": "^2.0.2",
+    "vue": "3.5.43"
+  }
+}
