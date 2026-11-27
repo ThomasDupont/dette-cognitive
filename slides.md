@@ -51,3 +51,7 @@ src: ./pages/10-examples.md
 ---
 src: ./pages/11-skills.md
 ---
+
+---
+src: ./pages/12-conclusion.md
+---
